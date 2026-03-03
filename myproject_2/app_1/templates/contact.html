@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact Us{% endblock %}
+
+{% block content %}
+
+<section class="py-5 bg-light">
+    <div class="container">
+        
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Get In Touch</h2>
+            <p class="text-muted">We would love to hear from you</p>
+        </div>
+
+        <div class="row g-4">
+            
+            <div class="col-md-4">
+                <div class="card border-0 shadow-lg h-100 text-center p-4 contact-card">
+                    <div class="mb-3">
+                        <i class="bi bi-telephone-fill fs-1 text-primary"></i>
+                    </div>
+                    <h5 class="fw-bold">Phone</h5>
+                    <p class="text-muted mb-0">+91 9876543210</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow-lg h-100 text-center p-4 contact-card">
+                    <div class="mb-3">
+                        <i class="bi bi-envelope-fill fs-1 text-danger"></i>
+                    </div>
+                    <h5 class="fw-bold">Email</h5>
+                    <p class="text-muted mb-0">myproject@email.com</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow-lg h-100 text-center p-4 contact-card">
+                    <div class="mb-3">
+                        <i class="bi bi-geo-alt-fill fs-1 text-success"></i>
+                    </div>
+                    <h5 class="fw-bold">Location</h5>
+                    <p class="text-muted mb-0">Hyderabad, India</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}
